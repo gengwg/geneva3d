@@ -1,0 +1,7 @@
+{
+  "name": "geneva3d",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" },
+  "routes": [{ "pattern": "geneva.getmuyu.com", "custom_domain": true }],
+  "workers_dev": true
+}
